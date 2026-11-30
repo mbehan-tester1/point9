@@ -8,6 +8,15 @@
     <language>en-IE</language>
     <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://mbehan-tester1.github.io/point9/feeds/rss.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <link>https://mbehan-tester1.github.io/point9/index.html?post=3a92959c-f301-4c37-9e56-ec3d24745788</link>
+      <guid isPermaLink="true">https://mbehan-tester1.github.io/point9/index.html?post=3a92959c-f301-4c37-9e56-ec3d24745788</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Your name here</dc:creator>
+      <description>Quick post</description>
+      <content:encoded><![CDATA[<article>
+  <p>Quick post</p>
+</article>]]></content:encoded>
+    </item>
   </channel>
 </rss>
