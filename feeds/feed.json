@@ -1,15 +1,17 @@
 {
-  "version": "https://jsonfeed.org/version/1.1",
-  "title": "Your site name",
-  "home_page_url": "https://example.com",
-  "feed_url": "https://example.com/feeds/feed.json",
-  "description": "Your home on the internet.",
-  "authors": [
-    {
-      "name": "Your name here",
-      "url": "https://example.com"
-    }
+  "items" : [
+
   ],
-  "language": "en-IE",
-  "items": []
+  "home_page_url" : "https://mbehan-tester1.github.io/point9",
+  "version" : "https://jsonfeed.org/version/1.1",
+  "language" : "en-IE",
+  "description" : "Your home on the internet.",
+  "title" : "Your site name",
+  "feed_url" : "https://mbehan-tester1.github.io/point9/feeds/feed.json",
+  "authors" : [
+    {
+      "name" : "Your name here",
+      "url" : "https://mbehan-tester1.github.io/point9"
+    }
+  ]
 }
