@@ -1,42 +1,42 @@
 {
   "version" : "https://jsonfeed.org/version/1.1",
-  "feed_url" : "https://mbehan-tester1.github.io/point9/feeds/feed.json",
-  "language" : "en-IE",
-  "home_page_url" : "https://mbehan-tester1.github.io/point9",
-  "description" : "Your home on the internet.",
   "authors" : [
     {
-      "name" : "Your name here",
-      "url" : "https://mbehan-tester1.github.io/point9"
+      "url" : "https://mbehan-tester1.github.io/point9",
+      "name" : "Your name here"
     }
   ],
   "items" : [
     {
-      "id" : "https://mbehan-tester1.github.io/point9/index.html?post=b28eadfb-9b30-467e-aaf5-0310279edd7b",
-      "summary" : "A black dog running in the ocean near a beach.",
       "authors" : [
         {
-          "name" : "Your name here",
-          "url" : "https://mbehan-tester1.github.io/point9"
+          "url" : "https://mbehan-tester1.github.io/point9",
+          "name" : "Your name here"
         }
       ],
-      "url" : "https://mbehan-tester1.github.io/point9/index.html?post=b28eadfb-9b30-467e-aaf5-0310279edd7b",
+      "summary" : "A black dog running in the water at a beach.",
       "date_published" : "2026-11-30T12:00:00Z",
-      "content_html" : "<article>\n  <p><img src=\"https://mbehan-tester1.github.io/point9/assets/posts/b28eadfb-9b30-467e-aaf5-0310279edd7b-1.jpg\" alt=\"A black dog running in the ocean near a beach.\"></p>\n</article>"
+      "url" : "https://mbehan-tester1.github.io/point9/index.html?post=b28eadfb-9b30-467e-aaf5-0310279edd7b",
+      "id" : "https://mbehan-tester1.github.io/point9/index.html?post=b28eadfb-9b30-467e-aaf5-0310279edd7b",
+      "content_html" : "<article>\n  <p><img src=\"https://mbehan-tester1.github.io/point9/assets/posts/b28eadfb-9b30-467e-aaf5-0310279edd7b-1f53d4b1-b036-46e9-b499-88694259bcce-1.jpg\" alt=\"A black dog running in the water at a beach.\"></p>\n</article>"
     },
     {
-      "id" : "https://mbehan-tester1.github.io/point9/index.html?post=3a92959c-f301-4c37-9e56-ec3d24745788",
-      "url" : "https://mbehan-tester1.github.io/point9/index.html?post=3a92959c-f301-4c37-9e56-ec3d24745788",
-      "content_html" : "<article>\n  <p>Quick post</p>\n</article>",
+      "summary" : "Quick post",
       "authors" : [
         {
-          "name" : "Your name here",
-          "url" : "https://mbehan-tester1.github.io/point9"
+          "url" : "https://mbehan-tester1.github.io/point9",
+          "name" : "Your name here"
         }
       ],
-      "summary" : "Quick post",
-      "date_published" : "2026-11-30T12:00:00Z"
+      "id" : "https://mbehan-tester1.github.io/point9/index.html?post=3a92959c-f301-4c37-9e56-ec3d24745788",
+      "date_published" : "2026-11-30T12:00:00Z",
+      "url" : "https://mbehan-tester1.github.io/point9/index.html?post=3a92959c-f301-4c37-9e56-ec3d24745788",
+      "content_html" : "<article>\n  <p>Quick post</p>\n</article>"
     }
   ],
-  "title" : "Your site name"
+  "home_page_url" : "https://mbehan-tester1.github.io/point9",
+  "title" : "Your site name",
+  "feed_url" : "https://mbehan-tester1.github.io/point9/feeds/feed.json",
+  "description" : "Your home on the internet.",
+  "language" : "en-IE"
 }
